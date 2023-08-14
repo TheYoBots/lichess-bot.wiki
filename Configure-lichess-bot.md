@@ -1,4 +1,4 @@
-# Configuring lichess-bot
+# Configuring lichess-bot - test
 There are many possible options within `config.yml` for configuring lichess-bot.
 
 ## Engine options

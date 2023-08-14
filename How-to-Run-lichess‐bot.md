@@ -1,4 +1,4 @@
-## Running lichess-bot
+## Running lichess-bot - test
 After activating the virtual environment created in the installation steps (the `source` line for Linux and Macs or the `activate` script for Windows), run
 ```
 python3 lichess-bot.py
