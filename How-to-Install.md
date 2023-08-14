@@ -1,4 +1,4 @@
-### Mac/Linux - test
+### Mac/Linux
 - **NOTE: Only Python 3.9 or later is supported!**
 - Download the repo into lichess-bot directory.
 - Navigate to the directory in cmd/Terminal: `cd lichess-bot`.
